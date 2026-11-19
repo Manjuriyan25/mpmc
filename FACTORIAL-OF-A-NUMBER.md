@@ -55,7 +55,8 @@ OUTPUT
 
 ---
 MANUAL CALCULATIONS
-5!=5*4*3*2*1
+5!=5 * 4 * 3 * 2 * 1
+
 5!=120
 ---
 
